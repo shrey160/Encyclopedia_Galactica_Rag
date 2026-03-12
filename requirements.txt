@@ -6,4 +6,3 @@ pathlib
 pypdf
 langchain_core
 dotenv
-re
